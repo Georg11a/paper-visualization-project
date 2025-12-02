@@ -1,0 +1,10 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user
+
+# Mac specific
+.DS_Store
+
+# Large data files (optional - if your CSV is too large)
+# unique.csv
